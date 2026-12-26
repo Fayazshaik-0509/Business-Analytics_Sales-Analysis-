@@ -1,0 +1,601 @@
+order_id,order_date,region,category,product,quantity,unit_price,discount_pct,revenue,cost,profit,customer_type
+ORD-0026,2024-01-05,Central,Accessories,Webcam,1,33.86,0.05,32.16,18.62,13.54,Returning
+ORD-0493,2024-01-05,East,Technology,Monitor,1,323.85,0.1,291.47,220.22,71.25,Returning
+ORD-0444,2024-01-06,South,Furniture,Office Chair,8,588.49,0.0,4707.89,2918.89,1789.0,New
+ORD-0189,2024-01-06,West,Technology,Printer,6,658.56,0.2,3161.11,2686.94,474.17,Returning
+ORD-0017,2024-01-08,Central,Furniture,Meeting Table,3,329.18,0.15,839.41,612.27,227.14,New
+ORD-0375,2024-01-09,North,Office Supplies,Pen Set,6,40.39,0.15,205.97,116.31,89.66,Returning
+ORD-0552,2024-01-09,South,Office Supplies,Notebook,2,12.48,0.0,24.96,11.98,12.98,New
+ORD-0479,2024-01-11,West,Accessories,Webcam,3,68.52,0.15,174.74,113.06,61.68,Returning
+ORD-0516,2024-01-12,East,Technology,Printer,3,669.23,0.0,2007.68,1365.22,642.46,New
+ORD-0538,2024-01-12,Central,Office Supplies,Notebook,3,2.46,0.0,7.39,3.55,3.84,Returning
+ORD-0527,2024-01-13,South,Accessories,Webcam,6,118.52,0.0,711.11,391.11,320.0,Returning
+ORD-0481,2024-01-14,West,Accessories,Mouse,5,103.66,0.0,518.32,285.08,233.24,Returning
+ORD-0480,2024-01-15,Central,Office Supplies,Notebook,3,28.65,0.1,77.34,41.25,36.09,Returning
+ORD-0065,2024-01-17,South,Accessories,Webcam,5,100.34,0.0,501.7,275.93,225.77,Returning
+ORD-0184,2024-01-18,Central,Office Supplies,Notebook,8,13.79,0.0,110.3,52.95,57.35,Returning
+ORD-0024,2024-01-19,West,Office Supplies,File Folder,1,26.99,0.15,22.94,12.95,9.99,Returning
+ORD-0416,2024-01-20,Central,Accessories,Headphones,3,45.9,0.0,137.71,75.74,61.97,Returning
+ORD-0354,2024-01-20,North,Furniture,Bookshelf,1,564.41,0.0,564.41,349.94,214.47,New
+ORD-0104,2024-01-23,West,Accessories,Webcam,5,78.83,0.1,354.71,216.77,137.94,New
+ORD-0503,2024-01-23,East,Office Supplies,File Folder,2,35.26,0.1,63.46,33.85,29.61,Returning
+ORD-0139,2024-01-24,Central,Furniture,Office Chair,1,184.62,0.15,156.92,114.46,42.46,New
+ORD-0463,2024-01-24,South,Furniture,Office Chair,2,193.33,0.1,347.99,239.73,108.26,New
+ORD-0037,2024-01-26,South,Accessories,Webcam,6,58.99,0.1,318.53,194.66,123.87,Returning
+ORD-0239,2024-01-27,North,Office Supplies,Stapler,7,6.06,0.1,38.16,20.35,17.81,Returning
+ORD-0202,2024-01-28,West,Technology,Printer,2,444.07,0.05,843.74,603.94,239.8,Returning
+ORD-0349,2024-01-29,South,Technology,Keyboard,1,697.84,0.1,628.05,474.53,153.52,New
+ORD-0546,2024-01-29,South,Office Supplies,Pen Set,8,11.32,0.05,86.02,43.46,42.56,Returning
+ORD-0449,2024-01-31,Central,Office Supplies,Notebook,5,15.47,0.05,73.5,37.14,36.36,Returning
+ORD-0253,2024-02-02,North,Office Supplies,File Folder,7,34.45,0.15,204.96,115.74,89.22,Returning
+ORD-0398,2024-02-03,West,Furniture,Desk,3,498.36,0.0,1495.08,926.95,568.13,Returning
+ORD-0187,2024-02-03,Central,Office Supplies,Notebook,8,39.7,0.1,285.82,152.44,133.38,Returning
+ORD-0333,2024-02-06,East,Technology,Laptop,5,760.73,0.1,3423.3,2586.49,836.81,Returning
+ORD-0281,2024-02-06,Central,Technology,Monitor,5,378.12,0.15,1607.03,1285.62,321.41,Returning
+ORD-0039,2024-02-06,North,Accessories,Webcam,5,53.08,0.1,238.84,145.96,92.88,Returning
+ORD-0423,2024-02-06,North,Furniture,Office Chair,3,151.75,0.0,455.24,282.25,172.99,Returning
+ORD-0092,2024-02-07,East,Technology,Keyboard,1,583.08,0.0,583.08,396.5,186.58,New
+ORD-0581,2024-02-08,North,Technology,Monitor,5,134.38,0.0,671.91,456.9,215.01,New
+ORD-0562,2024-02-11,East,Accessories,Mouse,2,148.86,0.0,297.72,163.75,133.97,Returning
+ORD-0272,2024-02-12,North,Office Supplies,Pen Set,8,25.2,0.1,181.41,96.75,84.66,Returning
+ORD-0132,2024-02-14,South,Technology,Keyboard,7,152.61,0.15,908.05,726.44,181.61,Returning
+ORD-0363,2024-02-16,South,Office Supplies,Notebook,1,5.09,0.0,5.09,2.44,2.65,New
+ORD-0198,2024-02-19,North,Accessories,Webcam,6,68.83,0.05,392.34,227.14,165.2,Returning
+ORD-0467,2024-02-21,Central,Technology,Printer,5,151.32,0.0,756.6,514.48,242.12,New
+ORD-0334,2024-02-21,North,Technology,Printer,8,133.76,0.1,963.09,727.67,235.42,Returning
+ORD-0510,2024-02-23,West,Office Supplies,File Folder,7,35.07,0.15,208.66,117.83,90.83,Returning
+ORD-0004,2024-02-25,East,Technology,Keyboard,2,663.16,0.05,1260.0,901.9,358.1,New
+ORD-0396,2024-02-25,Central,Office Supplies,File Folder,4,24.12,0.05,91.64,46.3,45.34,New
+ORD-0572,2024-02-26,Central,Accessories,USB Hub,5,66.3,0.15,281.78,182.33,99.45,Returning
+ORD-0591,2024-02-27,Central,Furniture,Meeting Table,3,395.59,0.0,1186.76,735.79,450.97,Returning
+ORD-0209,2024-02-28,East,Accessories,Webcam,8,64.54,0.05,490.54,284.0,206.54,Returning
+ORD-0103,2024-02-29,South,Furniture,Office Chair,5,512.88,0.0,2564.38,1589.91,974.47,New
+ORD-0197,2024-03-03,West,Technology,Monitor,1,940.79,0.1,846.71,639.74,206.97,Returning
+ORD-0042,2024-03-04,Central,Accessories,Mouse,7,36.79,0.0,257.56,141.66,115.9,Returning
+ORD-0362,2024-03-05,North,Furniture,Office Chair,8,188.07,0.15,1278.88,932.83,346.05,New
+ORD-0228,2024-03-08,Central,Accessories,Mouse,8,34.95,0.0,279.57,153.76,125.81,New
+ORD-0002,2024-03-08,East,Furniture,Bookshelf,3,398.78,0.0,1196.35,741.74,454.61,New
+ORD-0053,2024-03-09,South,Technology,Monitor,5,410.65,0.0,2053.26,1396.21,657.05,Returning
+ORD-0221,2024-03-10,West,Accessories,USB Hub,4,167.53,0.0,670.14,368.57,301.57,Returning
+ORD-0005,2024-03-12,South,Technology,Keyboard,4,250.35,0.1,901.27,680.96,220.31,Returning
+ORD-0461,2024-03-13,West,Furniture,Office Chair,5,251.39,0.0,1256.97,779.32,477.65,Returning
+ORD-0537,2024-03-13,South,Furniture,Desk,4,268.9,0.1,968.05,666.88,301.17,Returning
+ORD-0365,2024-03-15,North,Furniture,Desk,5,94.47,0.0,472.35,292.86,179.49,New
+ORD-0248,2024-03-15,South,Technology,Keyboard,8,274.24,0.1,1974.55,1491.88,482.67,Returning
+ORD-0434,2024-03-17,South,Furniture,Meeting Table,2,115.99,0.05,220.39,143.83,76.56,Returning
+ORD-0126,2024-03-18,North,Office Supplies,Notebook,5,44.66,0.05,212.12,107.18,104.94,Returning
+ORD-0205,2024-03-18,Central,Technology,Keyboard,4,741.16,0.0,2964.66,2015.97,948.69,New
+ORD-0028,2024-03-24,West,Office Supplies,File Folder,5,19.74,0.05,93.77,47.38,46.39,Returning
+ORD-0368,2024-03-25,Central,Accessories,Headphones,6,111.94,0.0,671.61,369.39,302.22,Returning
+ORD-0324,2024-03-27,East,Technology,Monitor,8,558.87,0.1,4023.86,3040.25,983.61,New
+ORD-0203,2024-03-28,North,Furniture,Office Chair,5,312.87,0.1,1407.93,969.91,438.02,Returning
+ORD-0325,2024-03-29,West,Technology,Monitor,7,76.2,0.0,533.37,362.69,170.68,New
+ORD-0526,2024-03-31,South,Furniture,Bookshelf,7,376.92,0.15,2242.7,1635.85,606.85,New
+ORD-0348,2024-04-01,East,Furniture,Office Chair,2,341.08,0.15,579.84,422.94,156.9,Returning
+ORD-0374,2024-04-01,South,Furniture,Bookshelf,6,214.71,0.1,1159.41,798.71,360.7,New
+ORD-0157,2024-04-02,Central,Technology,Keyboard,3,917.76,0.15,2340.28,1872.23,468.05,Returning
+ORD-0543,2024-04-03,Central,Furniture,Meeting Table,3,372.21,0.15,949.14,692.32,256.82,New
+ORD-0056,2024-04-03,Central,Office Supplies,Notebook,4,24.05,0.15,81.76,46.17,35.59,Returning
+ORD-0150,2024-04-03,East,Accessories,USB Hub,4,82.25,0.05,312.54,180.94,131.6,New
+ORD-0176,2024-04-03,East,Technology,Laptop,7,812.29,0.0,5686.05,3866.51,1819.54,New
+ORD-0476,2024-04-03,West,Technology,Keyboard,4,820.35,0.05,3117.32,2231.34,885.98,New
+ORD-0344,2024-04-04,East,Furniture,Bookshelf,5,529.28,0.2,2117.1,1640.75,476.35,New
+ORD-0116,2024-04-05,West,Office Supplies,Pen Set,3,7.41,0.1,20.01,10.67,9.34,Returning
+ORD-0394,2024-04-10,South,Office Supplies,File Folder,2,25.4,0.0,50.79,24.38,26.41,Returning
+ORD-0222,2024-04-12,South,Technology,Monitor,1,655.15,0.1,589.63,445.5,144.13,New
+ORD-0395,2024-04-17,East,Furniture,Meeting Table,8,516.36,0.0,4130.88,2561.15,1569.73,New
+ORD-0350,2024-04-18,Central,Technology,Monitor,8,102.62,0.1,738.83,558.23,180.6,New
+ORD-0383,2024-04-18,South,Technology,Keyboard,5,283.95,0.15,1206.79,965.43,241.36,Returning
+ORD-0418,2024-04-20,Central,Office Supplies,Stapler,4,13.96,0.0,55.84,26.8,29.04,New
+ORD-0020,2024-04-20,Central,Furniture,Meeting Table,3,128.0,0.2,307.21,238.09,69.12,Returning
+ORD-0112,2024-04-21,Central,Technology,Printer,1,459.73,0.05,436.74,312.61,124.13,New
+ORD-0431,2024-04-23,Central,Furniture,Meeting Table,2,102.73,0.0,205.46,127.39,78.07,New
+ORD-0135,2024-04-25,South,Office Supplies,Pen Set,4,34.59,0.1,124.52,66.41,58.11,New
+ORD-0384,2024-04-26,Central,Office Supplies,Pen Set,3,26.05,0.0,78.14,37.51,40.63,Returning
+ORD-0330,2024-04-26,East,Accessories,Mouse,1,64.48,0.0,64.48,35.46,29.02,New
+ORD-0185,2024-04-27,South,Technology,Monitor,7,406.27,0.1,2559.51,1933.85,625.66,Returning
+ORD-0216,2024-04-28,East,Technology,Printer,4,591.08,0.05,2246.11,1607.74,638.37,New
+ORD-0532,2024-04-28,South,Office Supplies,Stapler,3,27.17,0.15,69.28,39.12,30.16,Returning
+ORD-0108,2024-04-30,South,Technology,Laptop,8,481.24,0.0,3849.9,2617.93,1231.97,New
+ORD-0430,2024-04-30,West,Technology,Printer,6,356.06,0.0,2136.35,1452.72,683.63,Returning
+ORD-0156,2024-05-05,Central,Technology,Keyboard,5,873.75,0.0,4368.75,2970.75,1398.0,New
+ORD-0117,2024-05-05,North,Technology,Printer,3,224.02,0.1,604.85,457.0,147.85,New
+ORD-0163,2024-05-07,West,Accessories,Mouse,4,64.52,0.1,232.29,141.95,90.34,Returning
+ORD-0436,2024-05-07,South,Furniture,Desk,5,408.16,0.15,1734.68,1265.3,469.38,Returning
+ORD-0023,2024-05-07,South,Technology,Monitor,3,748.55,0.0,2245.65,1527.04,718.61,New
+ORD-0282,2024-05-07,West,Office Supplies,Stapler,5,2.71,0.1,12.19,6.5,5.69,New
+ORD-0357,2024-05-07,West,Accessories,Mouse,4,26.21,0.05,99.6,57.66,41.94,Returning
+ORD-0274,2024-05-13,South,Technology,Laptop,3,522.3,0.1,1410.2,1065.49,344.71,Returning
+ORD-0293,2024-05-15,East,Technology,Keyboard,2,119.6,0.05,227.23,162.65,64.58,Returning
+ORD-0277,2024-05-16,East,Accessories,Mouse,4,113.47,0.2,363.11,249.64,113.47,New
+ORD-0446,2024-05-18,Central,Technology,Laptop,4,182.98,0.0,731.93,497.71,234.22,New
+ORD-0271,2024-05-19,West,Accessories,Mouse,6,172.69,0.1,932.5,569.86,362.64,Returning
+ORD-0062,2024-05-20,South,Furniture,Desk,4,137.22,0.0,548.89,340.31,208.58,Returning
+ORD-0278,2024-05-24,North,Accessories,Mouse,8,149.31,0.05,1134.73,656.95,477.78,Returning
+ORD-0598,2024-05-27,South,Office Supplies,Notebook,6,33.03,0.15,168.44,95.12,73.32,Returning
+ORD-0315,2024-05-27,Central,Furniture,Office Chair,2,451.04,0.05,856.98,559.29,297.69,Returning
+ORD-0019,2024-05-28,Central,Technology,Laptop,1,547.14,0.0,547.14,372.06,175.08,New
+ORD-0147,2024-05-28,East,Technology,Printer,6,554.21,0.05,3159.02,2261.2,897.82,New
+ORD-0229,2024-05-31,North,Furniture,Office Chair,7,306.09,0.0,2142.6,1328.41,814.19,Returning
+ORD-0041,2024-06-01,West,Accessories,Mouse,1,81.16,0.1,73.05,44.64,28.41,New
+ORD-0577,2024-06-01,West,Technology,Laptop,7,65.5,0.1,412.66,311.79,100.87,New
+ORD-0256,2024-06-03,East,Technology,Laptop,6,84.07,0.1,454.0,343.02,110.98,Returning
+ORD-0305,2024-06-04,West,Technology,Laptop,5,684.56,0.0,3422.8,2327.5,1095.3,New
+ORD-0255,2024-06-05,South,Accessories,USB Hub,7,130.39,0.1,821.47,502.01,319.46,New
+ORD-0511,2024-06-06,North,Technology,Printer,4,705.49,0.05,2680.85,1918.92,761.93,New
+ORD-0142,2024-06-07,North,Furniture,Desk,8,259.6,0.0,2076.81,1287.62,789.19,New
+ORD-0443,2024-06-08,North,Furniture,Meeting Table,6,284.18,0.05,1619.8,1057.13,562.67,New
+ORD-0500,2024-06-09,Central,Accessories,Headphones,8,91.42,0.05,694.76,402.23,292.53,Returning
+ORD-0267,2024-06-10,West,Office Supplies,Notebook,8,7.33,0.1,52.77,28.14,24.63,Returning
+ORD-0070,2024-06-11,East,Furniture,Meeting Table,8,587.52,0.0,4700.18,2914.11,1786.07,Returning
+ORD-0193,2024-06-12,West,Technology,Printer,4,900.36,0.15,3061.22,2448.98,612.24,Returning
+ORD-0319,2024-06-13,North,Furniture,Bookshelf,1,104.98,0.15,89.23,65.09,24.14,Returning
+ORD-0208,2024-06-13,South,Office Supplies,Pen Set,6,10.77,0.15,54.91,31.01,23.9,Returning
+ORD-0231,2024-06-14,North,Accessories,Headphones,4,100.22,0.2,320.71,220.49,100.22,New
+ORD-0234,2024-06-14,West,Furniture,Bookshelf,1,457.12,0.15,388.55,283.41,105.14,Returning
+ORD-0086,2024-06-17,East,Technology,Printer,2,73.31,0.1,131.96,99.7,32.26,Returning
+ORD-0352,2024-06-18,North,Furniture,Meeting Table,8,115.55,0.1,831.98,573.14,258.84,New
+ORD-0533,2024-06-19,North,Technology,Laptop,6,489.43,0.0,2936.57,1996.87,939.7,New
+ORD-0121,2024-06-19,West,Technology,Monitor,8,881.11,0.1,6343.97,4793.22,1550.75,Returning
+ORD-0571,2024-06-20,North,Technology,Printer,2,243.65,0.0,487.3,331.37,155.93,New
+ORD-0506,2024-06-20,North,Technology,Keyboard,8,273.29,0.1,1967.67,1486.68,480.99,Returning
+ORD-0181,2024-06-21,North,Technology,Printer,5,778.0,0.05,3695.48,2645.19,1050.29,New
+ORD-0191,2024-06-21,West,Office Supplies,Stapler,4,14.96,0.0,59.83,28.72,31.11,Returning
+ORD-0165,2024-06-24,South,Furniture,Desk,8,305.04,0.1,2196.29,1513.0,683.29,Returning
+ORD-0360,2024-06-26,South,Technology,Laptop,5,135.44,0.0,677.19,460.49,216.7,New
+ORD-0153,2024-06-28,North,Technology,Monitor,3,132.61,0.2,318.27,270.53,47.74,Returning
+ORD-0554,2024-06-28,South,Technology,Printer,7,872.17,0.0,6105.22,4151.55,1953.67,New
+ORD-0401,2024-06-29,South,Technology,Monitor,2,498.59,0.0,997.19,678.09,319.1,New
+ORD-0087,2024-06-30,Central,Technology,Monitor,7,605.3,0.0,4237.12,2881.24,1355.88,Returning
+ORD-0285,2024-06-30,East,Technology,Laptop,3,464.67,0.1,1254.6,947.92,306.68,Returning
+ORD-0027,2024-07-02,West,Accessories,USB Hub,7,28.55,0.15,169.9,109.93,59.97,New
+ORD-0303,2024-07-04,West,Technology,Monitor,5,508.62,0.0,2543.11,1729.31,813.8,Returning
+ORD-0469,2024-07-05,West,Furniture,Desk,1,139.82,0.2,111.86,86.69,25.17,New
+ORD-0052,2024-07-07,West,Office Supplies,File Folder,5,14.96,0.1,67.31,35.9,31.41,Returning
+ORD-0482,2024-07-08,North,Accessories,Mouse,1,152.84,0.0,152.84,84.06,68.78,New
+ORD-0477,2024-07-08,North,Accessories,Mouse,2,112.81,0.0,225.61,124.09,101.52,New
+ORD-0245,2024-07-08,North,Technology,Keyboard,5,278.99,0.15,1185.73,948.58,237.15,New
+ORD-0161,2024-07-09,East,Technology,Keyboard,1,184.01,0.15,156.41,125.13,31.28,Returning
+ORD-0556,2024-07-10,West,Technology,Printer,2,471.39,0.1,848.5,641.09,207.41,New
+ORD-0294,2024-07-12,South,Technology,Laptop,7,224.54,0.15,1335.99,1068.79,267.2,Returning
+ORD-0128,2024-07-14,North,Accessories,Mouse,4,93.51,0.15,317.95,205.73,112.22,Returning
+ORD-0083,2024-07-19,East,Furniture,Office Chair,4,98.32,0.05,373.62,243.83,129.79,New
+ORD-0317,2024-07-21,East,Technology,Monitor,5,255.46,0.05,1213.44,868.57,344.87,Returning
+ORD-0593,2024-07-23,West,Furniture,Office Chair,3,454.55,0.05,1295.47,845.47,450.0,Returning
+ORD-0361,2024-07-24,Central,Accessories,Mouse,5,104.56,0.0,522.79,287.53,235.26,Returning
+ORD-0521,2024-07-24,East,Accessories,Mouse,1,69.14,0.0,69.14,38.03,31.11,Returning
+ORD-0169,2024-07-25,North,Office Supplies,Notebook,6,6.76,0.0,40.57,19.47,21.1,New
+ORD-0032,2024-07-25,North,Accessories,USB Hub,1,107.11,0.05,101.75,58.91,42.84,New
+ORD-0155,2024-07-25,North,Office Supplies,Stapler,3,42.24,0.0,126.73,60.83,65.9,Returning
+ORD-0308,2024-07-26,North,Furniture,Office Chair,1,286.57,0.2,229.26,177.68,51.58,Returning
+ORD-0563,2024-07-26,East,Office Supplies,Stapler,1,14.99,0.15,12.74,7.19,5.55,Returning
+ORD-0435,2024-07-26,South,Accessories,Webcam,8,90.67,0.15,616.56,398.95,217.61,Returning
+ORD-0287,2024-07-28,Central,Office Supplies,Notebook,5,7.26,0.0,36.29,17.42,18.87,New
+ORD-0122,2024-07-28,South,Furniture,Bookshelf,2,198.47,0.05,377.09,246.1,130.99,Returning
+ORD-0599,2024-07-30,Central,Office Supplies,File Folder,2,5.7,0.05,10.83,5.47,5.36,Returning
+ORD-0518,2024-07-30,West,Technology,Keyboard,4,832.44,0.0,3329.75,2264.23,1065.52,Returning
+ORD-0124,2024-07-30,Central,Furniture,Desk,8,121.99,0.15,829.53,605.07,224.46,New
+ORD-0196,2024-07-31,South,Office Supplies,Notebook,2,41.64,0.0,83.28,39.98,43.3,New
+ORD-0419,2024-08-01,West,Technology,Monitor,2,97.87,0.1,176.16,133.1,43.06,Returning
+ORD-0237,2024-08-01,West,Furniture,Desk,4,220.28,0.0,881.11,546.29,334.82,Returning
+ORD-0388,2024-08-02,East,Office Supplies,Stapler,6,34.08,0.05,194.28,98.16,96.12,New
+ORD-0088,2024-08-04,South,Office Supplies,File Folder,8,15.69,0.1,112.98,60.25,52.73,Returning
+ORD-0069,2024-08-05,North,Accessories,Headphones,8,68.9,0.0,551.23,303.18,248.05,Returning
+ORD-0393,2024-08-05,West,Accessories,Mouse,4,37.94,0.1,136.6,83.48,53.12,New
+ORD-0373,2024-08-06,South,Office Supplies,Pen Set,4,3.67,0.05,13.93,7.04,6.89,Returning
+ORD-0099,2024-08-12,West,Accessories,USB Hub,4,32.29,0.0,129.15,71.03,58.12,New
+ORD-0131,2024-08-13,South,Furniture,Bookshelf,6,460.07,0.05,2622.38,1711.44,910.94,New
+ORD-0254,2024-08-14,South,Technology,Laptop,7,631.8,0.1,3980.34,3007.37,972.97,New
+ORD-0301,2024-08-15,South,Office Supplies,Stapler,5,32.51,0.15,138.17,78.03,60.14,New
+ORD-0400,2024-08-15,Central,Furniture,Office Chair,7,60.08,0.15,357.5,260.77,96.73,Returning
+ORD-0451,2024-08-15,Central,Accessories,Headphones,6,154.44,0.0,926.65,509.66,416.99,Returning
+ORD-0025,2024-08-17,Central,Technology,Monitor,1,884.44,0.1,796.0,601.42,194.58,New
+ORD-0246,2024-08-17,Central,Office Supplies,Pen Set,6,6.48,0.05,36.93,18.66,18.27,Returning
+ORD-0085,2024-08-21,North,Furniture,Office Chair,8,295.33,0.0,2362.68,1464.86,897.82,Returning
+ORD-0018,2024-08-22,North,Office Supplies,Pen Set,1,30.36,0.1,27.32,14.57,12.75,Returning
+ORD-0127,2024-08-24,West,Accessories,Webcam,3,124.28,0.05,354.21,205.07,149.14,Returning
+ORD-0587,2024-08-26,South,Furniture,Meeting Table,7,441.62,0.2,2473.08,1916.64,556.44,Returning
+ORD-0284,2024-08-26,South,Technology,Keyboard,3,311.03,0.2,746.48,634.51,111.97,Returning
+ORD-0061,2024-08-28,North,Accessories,Mouse,5,86.2,0.05,409.46,237.05,172.41,Returning
+ORD-0320,2024-08-29,East,Furniture,Office Chair,1,101.94,0.05,96.85,63.21,33.64,New
+ORD-0250,2024-08-29,South,Technology,Monitor,3,275.37,0.1,743.49,561.75,181.74,New
+ORD-0302,2024-08-31,East,Office Supplies,File Folder,8,8.0,0.0,63.99,30.71,33.28,Returning
+ORD-0106,2024-08-31,South,Technology,Printer,6,815.46,0.0,4892.75,3327.07,1565.68,New
+ORD-0580,2024-09-02,South,Technology,Laptop,8,869.44,0.0,6955.54,4729.77,2225.77,New
+ORD-0450,2024-09-02,South,Office Supplies,Stapler,2,13.17,0.0,26.34,12.64,13.7,Returning
+ORD-0244,2024-09-03,East,Office Supplies,Pen Set,3,26.25,0.0,78.74,37.79,40.95,Returning
+ORD-0035,2024-09-04,South,Furniture,Bookshelf,6,113.97,0.0,683.81,423.97,259.84,New
+ORD-0200,2024-09-04,East,Furniture,Meeting Table,2,549.04,0.0,1098.07,680.8,417.27,Returning
+ORD-0387,2024-09-05,West,Office Supplies,Stapler,4,42.08,0.05,159.91,80.8,79.11,Returning
+ORD-0403,2024-09-06,East,Furniture,Desk,8,191.79,0.1,1380.92,951.3,429.62,Returning
+ORD-0353,2024-09-06,North,Technology,Printer,5,937.86,0.1,4220.39,3188.74,1031.65,Returning
+ORD-0483,2024-09-08,Central,Furniture,Bookshelf,7,105.4,0.1,664.05,457.46,206.59,Returning
+ORD-0465,2024-09-10,East,Office Supplies,Stapler,8,33.21,0.1,239.09,127.52,111.57,Returning
+ORD-0359,2024-09-10,East,Office Supplies,Pen Set,6,31.12,0.1,168.04,89.62,78.42,Returning
+ORD-0077,2024-09-10,Central,Office Supplies,File Folder,3,34.33,0.0,103.0,49.44,53.56,New
+ORD-0168,2024-09-12,North,Furniture,Bookshelf,7,451.16,0.1,2842.33,1958.05,884.28,New
+ORD-0568,2024-09-12,North,Office Supplies,Stapler,7,14.39,0.15,85.61,48.34,37.27,Returning
+ORD-0236,2024-09-14,South,Accessories,USB Hub,3,56.56,0.0,169.69,93.33,76.36,New
+ORD-0223,2024-09-15,Central,Accessories,USB Hub,5,120.64,0.0,603.18,331.75,271.43,Returning
+ORD-0573,2024-09-16,North,Accessories,Mouse,3,46.95,0.0,140.84,77.46,63.38,New
+ORD-0496,2024-09-18,South,Furniture,Bookshelf,2,60.39,0.05,114.74,74.89,39.85,Returning
+ORD-0565,2024-09-20,North,Furniture,Desk,2,440.28,0.05,836.53,545.95,290.58,Returning
+ORD-0438,2024-09-20,North,Technology,Keyboard,4,283.51,0.0,1134.05,771.15,362.9,New
+ORD-0180,2024-09-22,Central,Office Supplies,Stapler,7,11.16,0.1,70.32,37.51,32.81,New
+ORD-0022,2024-09-25,East,Technology,Laptop,8,263.08,0.0,2104.63,1431.15,673.48,Returning
+ORD-0275,2024-09-27,East,Accessories,Webcam,5,156.9,0.1,706.04,431.47,274.57,New
+ORD-0490,2024-09-28,Central,Office Supplies,Stapler,1,27.61,0.05,26.23,13.25,12.98,New
+ORD-0600,2024-09-30,West,Furniture,Meeting Table,8,280.06,0.0,2240.48,1389.1,851.38,New
+ORD-0346,2024-10-01,West,Office Supplies,Stapler,3,42.32,0.0,126.96,60.94,66.02,Returning
+ORD-0291,2024-10-02,Central,Accessories,Mouse,7,94.02,0.0,658.17,361.99,296.18,Returning
+ORD-0337,2024-10-03,North,Furniture,Desk,2,520.72,0.1,937.29,645.69,291.6,New
+ORD-0098,2024-10-08,East,Furniture,Meeting Table,6,257.97,0.1,1393.02,959.63,433.39,Returning
+ORD-0385,2024-10-09,South,Accessories,Headphones,8,144.22,0.0,1153.8,634.59,519.21,Returning
+ORD-0535,2024-10-10,Central,Furniture,Bookshelf,5,362.14,0.05,1720.18,1122.65,597.53,Returning
+ORD-0448,2024-10-11,East,Accessories,USB Hub,7,91.61,0.15,545.05,352.68,192.37,New
+ORD-0399,2024-10-11,South,Furniture,Bookshelf,6,487.4,0.1,2631.98,1813.14,818.84,Returning
+ORD-0322,2024-10-13,Central,Technology,Laptop,2,933.06,0.0,1866.11,1268.96,597.15,New
+ORD-0295,2024-10-14,West,Office Supplies,File Folder,7,44.7,0.15,265.98,150.2,115.78,Returning
+ORD-0377,2024-10-17,West,Technology,Keyboard,6,541.83,0.0,3250.95,2210.65,1040.3,Returning
+ORD-0541,2024-10-18,South,Furniture,Office Chair,8,472.98,0.0,3783.86,2346.0,1437.86,Returning
+ORD-0183,2024-10-21,East,Technology,Printer,6,727.89,0.0,4367.33,2969.79,1397.54,New
+ORD-0486,2024-10-23,East,Technology,Monitor,4,577.84,0.0,2311.35,1571.72,739.63,New
+ORD-0063,2024-10-24,West,Office Supplies,Stapler,4,38.27,0.1,137.79,73.49,64.3,Returning
+ORD-0569,2024-10-24,East,Office Supplies,Pen Set,8,27.86,0.0,222.9,106.99,115.91,Returning
+ORD-0553,2024-10-26,East,Technology,Keyboard,5,612.12,0.1,2754.55,2081.22,673.33,Returning
+ORD-0462,2024-10-27,Central,Furniture,Meeting Table,2,282.49,0.0,564.97,350.28,214.69,New
+ORD-0445,2024-10-28,South,Technology,Printer,4,352.39,0.15,1198.14,958.51,239.63,Returning
+ORD-0091,2024-10-30,East,Technology,Printer,1,943.74,0.15,802.18,641.74,160.44,Returning
+ORD-0389,2024-10-31,Central,Accessories,USB Hub,5,138.91,0.05,659.83,382.01,277.82,Returning
+ORD-0522,2024-11-02,East,Office Supplies,Notebook,4,38.74,0.1,139.48,74.39,65.09,Returning
+ORD-0259,2024-11-03,East,Furniture,Bookshelf,1,592.11,0.1,532.9,367.11,165.79,Returning
+ORD-0066,2024-11-03,South,Office Supplies,Pen Set,2,3.07,0.05,5.83,2.94,2.89,Returning
+ORD-0059,2024-11-06,South,Technology,Laptop,5,153.3,0.1,689.87,521.23,168.64,Returning
+ORD-0204,2024-11-07,South,Furniture,Bookshelf,8,299.6,0.0,2396.81,1486.02,910.79,New
+ORD-0080,2024-11-08,West,Office Supplies,Pen Set,7,9.96,0.0,69.74,33.47,36.27,Returning
+ORD-0233,2024-11-09,South,Office Supplies,Pen Set,4,26.59,0.15,90.42,51.06,39.36,New
+ORD-0148,2024-11-13,West,Office Supplies,File Folder,3,26.3,0.0,78.9,37.87,41.03,Returning
+ORD-0429,2024-11-13,North,Furniture,Meeting Table,4,159.24,0.1,573.26,394.91,178.35,Returning
+ORD-0455,2024-11-15,North,Office Supplies,Notebook,5,6.34,0.15,26.95,15.22,11.73,New
+ORD-0158,2024-11-16,West,Accessories,USB Hub,2,162.82,0.2,260.51,179.1,81.41,Returning
+ORD-0524,2024-11-17,East,Furniture,Desk,2,483.37,0.15,821.73,599.38,222.35,New
+ORD-0456,2024-11-17,East,Furniture,Office Chair,5,423.02,0.1,1903.57,1311.35,592.22,New
+ORD-0402,2024-11-18,South,Technology,Monitor,6,341.4,0.1,1843.55,1392.91,450.64,New
+ORD-0016,2024-11-18,Central,Technology,Laptop,8,481.48,0.05,3659.28,2619.28,1040.0,Returning
+ORD-0194,2024-11-19,West,Technology,Keyboard,5,750.24,0.2,3000.96,2550.81,450.15,Returning
+ORD-0120,2024-11-19,West,Office Supplies,Pen Set,4,15.86,0.05,60.25,30.44,29.81,New
+ORD-0072,2024-11-20,North,Accessories,USB Hub,6,115.72,0.15,590.19,381.88,208.31,Returning
+ORD-0584,2024-11-21,West,Technology,Keyboard,1,788.79,0.15,670.47,536.38,134.09,Returning
+ORD-0015,2024-11-22,South,Furniture,Bookshelf,2,367.02,0.1,660.63,455.1,205.53,Returning
+ORD-0498,2024-11-23,East,Technology,Printer,4,637.39,0.2,2039.63,1733.69,305.94,Returning
+ORD-0335,2024-11-24,West,Office Supplies,Stapler,1,14.6,0.1,13.14,7.01,6.13,New
+ORD-0082,2024-11-24,South,Furniture,Meeting Table,3,98.05,0.1,264.75,182.38,82.37,New
+ORD-0235,2024-11-24,West,Office Supplies,Stapler,8,24.32,0.0,194.59,93.4,101.19,New
+ORD-0192,2024-11-26,South,Accessories,Mouse,1,94.25,0.0,94.25,51.84,42.41,Returning
+ORD-0225,2024-11-26,South,Technology,Monitor,1,601.02,0.0,601.02,408.69,192.33,Returning
+ORD-0133,2024-11-28,North,Technology,Printer,6,451.1,0.15,2300.61,1840.49,460.12,New
+ORD-0130,2024-11-28,Central,Office Supplies,Stapler,7,39.01,0.05,259.45,131.09,128.36,New
+ORD-0097,2024-11-29,North,Technology,Printer,8,828.34,0.1,5964.07,4506.19,1457.88,Returning
+ORD-0030,2024-11-29,North,Accessories,Webcam,3,58.4,0.0,175.21,96.36,78.85,New
+ORD-0472,2024-11-30,Central,Office Supplies,Stapler,7,23.88,0.0,167.15,80.23,86.92,New
+ORD-0013,2024-12-04,Central,Technology,Monitor,8,457.48,0.0,3659.82,2488.68,1171.14,Returning
+ORD-0134,2024-12-05,North,Office Supplies,File Folder,3,25.69,0.1,69.36,36.99,32.37,New
+ORD-0531,2024-12-08,North,Office Supplies,Pen Set,4,2.26,0.05,8.59,4.34,4.25,New
+ORD-0454,2024-12-08,East,Office Supplies,Notebook,2,13.79,0.0,27.58,13.24,14.34,Returning
+ORD-0162,2024-12-10,South,Technology,Keyboard,7,604.1,0.0,4228.69,2875.51,1353.18,Returning
+ORD-0404,2024-12-11,East,Office Supplies,File Folder,6,43.5,0.05,247.96,125.28,122.68,New
+ORD-0536,2024-12-11,West,Technology,Laptop,2,498.05,0.0,996.1,677.35,318.75,Returning
+ORD-0534,2024-12-11,Central,Furniture,Bookshelf,7,281.82,0.05,1874.11,1223.1,651.01,Returning
+ORD-0137,2024-12-12,East,Technology,Printer,8,470.31,0.0,3762.48,2558.49,1203.99,New
+ORD-0367,2024-12-13,South,Furniture,Office Chair,8,315.79,0.15,2147.4,1566.34,581.06,New
+ORD-0029,2024-12-13,East,Furniture,Bookshelf,2,456.5,0.0,913.0,566.06,346.94,New
+ORD-0313,2024-12-14,East,Technology,Printer,2,85.69,0.0,171.39,116.54,54.85,New
+ORD-0154,2024-12-15,Central,Accessories,Mouse,6,100.88,0.2,484.23,332.91,151.32,New
+ORD-0238,2024-12-16,Central,Accessories,Headphones,5,140.01,0.15,595.04,385.02,210.02,Returning
+ORD-0376,2024-12-18,Central,Furniture,Bookshelf,1,292.03,0.15,248.23,181.06,67.17,Returning
+ORD-0299,2024-12-21,East,Technology,Laptop,5,303.21,0.0,1516.04,1030.91,485.13,Returning
+ORD-0355,2024-12-21,West,Office Supplies,Notebook,7,10.39,0.1,65.43,34.9,30.53,Returning
+ORD-0555,2024-12-24,South,Office Supplies,Stapler,2,2.3,0.1,4.13,2.2,1.93,Returning
+ORD-0597,2024-12-24,Central,Accessories,Webcam,8,63.67,0.0,509.35,280.14,229.21,New
+ORD-0484,2024-12-26,Central,Accessories,USB Hub,5,121.51,0.0,607.56,334.16,273.4,Returning
+ORD-0321,2024-12-26,Central,Technology,Laptop,1,542.45,0.0,542.45,368.87,173.58,New
+ORD-0332,2024-12-29,North,Accessories,Headphones,5,21.28,0.0,106.4,58.52,47.88,Returning
+ORD-0504,2025-01-01,East,Office Supplies,File Folder,2,15.64,0.05,29.71,15.01,14.7,New
+ORD-0508,2025-01-01,South,Accessories,Headphones,2,104.14,0.1,187.45,114.55,72.9,Returning
+ORD-0174,2025-01-03,West,Furniture,Bookshelf,6,599.34,0.15,3056.63,2229.54,827.09,Returning
+ORD-0009,2025-01-04,West,Accessories,Headphones,2,122.53,0.1,220.55,134.78,85.77,Returning
+ORD-0232,2025-01-05,South,Technology,Monitor,4,226.17,0.0,904.66,615.17,289.49,New
+ORD-0514,2025-01-05,North,Office Supplies,Stapler,4,42.36,0.15,144.02,81.33,62.69,Returning
+ORD-0151,2025-01-05,East,Office Supplies,Notebook,7,39.6,0.05,263.32,133.04,130.28,Returning
+ORD-0217,2025-01-07,North,Accessories,USB Hub,8,167.24,0.2,1070.36,735.87,334.49,Returning
+ORD-0050,2025-01-07,North,Technology,Printer,6,219.7,0.1,1186.39,896.39,290.0,Returning
+ORD-0559,2025-01-12,North,Accessories,Webcam,6,64.76,0.1,349.69,213.7,135.99,New
+ORD-0459,2025-01-12,Central,Accessories,Webcam,4,91.48,0.1,329.32,201.25,128.07,Returning
+ORD-0040,2025-01-13,East,Technology,Laptop,5,563.05,0.1,2533.72,1914.37,619.35,Returning
+ORD-0220,2025-01-15,West,Accessories,Headphones,6,88.87,0.15,453.22,293.26,159.96,New
+ORD-0551,2025-01-15,South,Technology,Monitor,6,260.31,0.15,1327.57,1062.06,265.51,New
+ORD-0215,2025-01-16,Central,Furniture,Desk,6,283.14,0.1,1528.93,1053.27,475.66,Returning
+ORD-0073,2025-01-18,South,Office Supplies,Stapler,1,30.88,0.15,26.25,14.82,11.43,Returning
+ORD-0309,2025-01-20,North,Accessories,Headphones,1,97.39,0.0,97.39,53.56,43.83,New
+ORD-0549,2025-01-20,North,Office Supplies,Pen Set,3,17.64,0.1,47.64,25.41,22.23,Returning
+ORD-0421,2025-01-20,North,Technology,Monitor,7,889.35,0.2,4980.34,4233.29,747.05,New
+ORD-0428,2025-01-21,East,Office Supplies,Notebook,8,32.33,0.0,258.67,124.16,134.51,New
+ORD-0548,2025-01-21,West,Accessories,USB Hub,4,131.83,0.0,527.33,290.03,237.3,Returning
+ORD-0164,2025-01-23,East,Technology,Printer,6,197.83,0.05,1127.63,807.15,320.48,Returning
+ORD-0210,2025-01-24,Central,Office Supplies,Pen Set,4,16.22,0.0,64.88,31.14,33.74,Returning
+ORD-0306,2025-01-24,Central,Office Supplies,Notebook,2,3.42,0.1,6.15,3.28,2.87,New
+ORD-0145,2025-01-24,South,Technology,Monitor,2,699.42,0.1,1258.95,951.21,307.74,Returning
+ORD-0515,2025-01-25,South,Accessories,Mouse,3,86.02,0.0,258.07,141.94,116.13,Returning
+ORD-0096,2025-01-25,West,Furniture,Meeting Table,6,249.16,0.1,1345.49,926.89,418.6,Returning
+ORD-0186,2025-01-28,West,Accessories,Headphones,7,61.99,0.1,390.51,238.65,151.86,New
+ORD-0488,2025-01-28,South,Furniture,Office Chair,7,206.34,0.1,1299.91,895.5,404.41,Returning
+ORD-0343,2025-01-29,South,Office Supplies,File Folder,3,30.35,0.1,81.95,43.7,38.25,New
+ORD-0119,2025-01-29,East,Technology,Monitor,6,335.04,0.0,2010.27,1366.98,643.29,Returning
+ORD-0173,2025-01-29,West,Furniture,Office Chair,3,282.93,0.0,848.8,526.26,322.54,Returning
+ORD-0268,2025-01-29,West,Accessories,Webcam,7,66.06,0.15,393.08,254.34,138.74,Returning
+ORD-0492,2025-02-01,North,Furniture,Desk,3,381.68,0.05,1087.79,709.93,377.86,New
+ORD-0422,2025-02-01,West,Office Supplies,Notebook,2,8.6,0.1,15.48,8.26,7.22,Returning
+ORD-0316,2025-02-01,East,Office Supplies,File Folder,6,3.96,0.05,22.59,11.41,11.18,New
+ORD-0044,2025-02-02,North,Accessories,Webcam,1,110.0,0.1,99.0,60.5,38.5,Returning
+ORD-0045,2025-02-02,North,Accessories,Webcam,3,166.14,0.1,448.56,274.12,174.44,Returning
+ORD-0049,2025-02-04,West,Office Supplies,File Folder,7,7.37,0.1,46.44,24.77,21.67,Returning
+ORD-0242,2025-02-06,East,Furniture,Office Chair,4,319.01,0.1,1148.45,791.15,357.3,Returning
+ORD-0517,2025-02-06,Central,Technology,Keyboard,8,876.15,0.15,5957.81,4766.25,1191.56,New
+ORD-0513,2025-02-07,South,Technology,Laptop,8,827.05,0.0,6616.36,4499.13,2117.23,New
+ORD-0304,2025-02-07,South,Technology,Laptop,4,853.08,0.0,3412.32,2320.37,1091.95,Returning
+ORD-0076,2025-02-09,North,Furniture,Desk,8,110.92,0.0,887.34,550.15,337.19,Returning
+ORD-0113,2025-02-10,North,Office Supplies,Stapler,4,22.33,0.0,89.32,42.87,46.45,Returning
+ORD-0260,2025-02-10,East,Furniture,Desk,7,277.04,0.05,1842.33,1202.36,639.97,New
+ORD-0425,2025-02-11,North,Furniture,Office Chair,3,510.13,0.05,1453.88,948.85,505.03,Returning
+ORD-0243,2025-02-12,North,Technology,Keyboard,8,755.17,0.05,5739.32,4108.14,1631.18,Returning
+ORD-0494,2025-02-14,North,Technology,Monitor,3,318.12,0.15,811.2,648.96,162.24,Returning
+ORD-0560,2025-02-14,Central,Accessories,Headphones,1,162.27,0.0,162.27,89.25,73.02,Returning
+ORD-0371,2025-02-15,Central,Accessories,Webcam,3,69.73,0.05,198.73,115.05,83.68,New
+ORD-0297,2025-02-18,East,Furniture,Bookshelf,7,74.61,0.1,470.07,323.83,146.24,Returning
+ORD-0364,2025-02-19,West,Office Supplies,Pen Set,8,27.57,0.1,198.54,105.89,92.65,Returning
+ORD-0289,2025-02-19,Central,Office Supplies,File Folder,1,5.82,0.15,4.94,2.79,2.15,Returning
+ORD-0265,2025-02-21,North,Accessories,Headphones,5,50.38,0.0,251.91,138.55,113.36,New
+ORD-0081,2025-02-22,North,Furniture,Meeting Table,4,577.27,0.0,2309.09,1431.64,877.45,Returning
+ORD-0125,2025-02-24,North,Technology,Keyboard,7,289.92,0.15,1725.04,1380.03,345.01,Returning
+ORD-0310,2025-02-26,Central,Technology,Laptop,6,363.03,0.05,2069.25,1481.15,588.1,Returning
+ORD-0432,2025-02-26,Central,Furniture,Desk,6,437.78,0.0,2626.68,1628.54,998.14,Returning
+ORD-0149,2025-02-27,South,Office Supplies,Notebook,8,10.07,0.15,68.46,38.66,29.8,New
+ORD-0171,2025-03-01,West,Furniture,Desk,2,433.34,0.1,780.01,537.34,242.67,Returning
+ORD-0576,2025-03-06,North,Technology,Laptop,2,48.88,0.05,92.86,66.47,26.39,Returning
+ORD-0102,2025-03-06,North,Technology,Monitor,7,838.42,0.2,4695.17,3990.89,704.28,New
+ORD-0509,2025-03-07,North,Technology,Keyboard,3,813.05,0.05,2317.18,1658.61,658.57,Returning
+ORD-0051,2025-03-08,East,Technology,Laptop,8,687.17,0.2,4397.88,3738.2,659.68,Returning
+ORD-0411,2025-03-09,North,Technology,Laptop,5,128.49,0.0,642.47,436.88,205.59,New
+ORD-0336,2025-03-09,East,Office Supplies,File Folder,8,12.09,0.1,87.05,46.43,40.62,Returning
+ORD-0558,2025-03-11,Central,Office Supplies,File Folder,2,22.93,0.05,43.56,22.01,21.55,Returning
+ORD-0586,2025-03-11,Central,Technology,Keyboard,3,832.22,0.15,2122.16,1697.73,424.43,Returning
+ORD-0564,2025-03-12,Central,Furniture,Desk,3,201.29,0.05,573.68,374.4,199.28,New
+ORD-0136,2025-03-13,Central,Office Supplies,Notebook,3,4.84,0.0,14.52,6.97,7.55,Returning
+ORD-0410,2025-03-18,West,Technology,Printer,4,485.78,0.2,1554.48,1321.31,233.17,Returning
+ORD-0390,2025-03-22,West,Office Supplies,Pen Set,1,26.39,0.15,22.43,12.67,9.76,New
+ORD-0557,2025-03-23,East,Technology,Keyboard,4,745.49,0.0,2981.97,2027.74,954.23,New
+ORD-0574,2025-03-23,West,Office Supplies,Pen Set,4,42.4,0.05,161.12,81.41,79.71,Returning
+ORD-0540,2025-03-24,North,Office Supplies,Notebook,7,42.83,0.1,269.84,143.91,125.93,New
+ORD-0190,2025-03-25,Central,Accessories,Webcam,3,25.95,0.05,73.95,42.81,31.14,New
+ORD-0055,2025-03-26,South,Furniture,Office Chair,2,354.66,0.1,638.39,439.78,198.61,Returning
+ORD-0457,2025-03-27,Central,Accessories,USB Hub,1,98.16,0.0,98.16,53.99,44.17,Returning
+ORD-0046,2025-03-31,North,Accessories,USB Hub,3,123.17,0.1,332.55,203.22,129.33,Returning
+ORD-0595,2025-04-02,West,Office Supplies,File Folder,6,41.27,0.1,222.85,118.85,104.0,Returning
+ORD-0312,2025-04-12,South,Office Supplies,Pen Set,8,27.62,0.0,220.98,106.07,114.91,Returning
+ORD-0286,2025-04-13,West,Furniture,Desk,1,405.07,0.1,364.57,251.15,113.42,Returning
+ORD-0175,2025-04-14,Central,Technology,Keyboard,1,476.87,0.1,429.18,324.27,104.91,New
+ORD-0502,2025-04-17,East,Furniture,Meeting Table,5,530.75,0.0,2653.73,1645.31,1008.42,New
+ORD-0068,2025-04-19,East,Office Supplies,Pen Set,8,6.91,0.05,52.49,26.52,25.97,Returning
+ORD-0105,2025-04-20,East,Accessories,Webcam,1,153.9,0.0,153.9,84.65,69.25,Returning
+ORD-0138,2025-04-21,Central,Office Supplies,Notebook,2,20.18,0.0,40.36,19.37,20.99,New
+ORD-0341,2025-04-21,North,Office Supplies,File Folder,4,18.08,0.05,68.7,34.71,33.99,Returning
+ORD-0043,2025-04-21,Central,Furniture,Office Chair,6,563.92,0.05,3214.34,2097.78,1116.56,Returning
+ORD-0182,2025-04-22,East,Furniture,Desk,4,397.87,0.05,1511.92,986.72,525.2,Returning
+ORD-0298,2025-04-23,Central,Furniture,Desk,5,301.76,0.0,1508.81,935.46,573.35,Returning
+ORD-0007,2025-04-23,East,Office Supplies,Pen Set,7,8.01,0.1,50.47,26.92,23.55,Returning
+ORD-0452,2025-04-25,South,Accessories,Webcam,8,30.19,0.1,217.38,132.85,84.53,Returning
+ORD-0342,2025-04-25,South,Furniture,Desk,1,495.91,0.15,421.52,307.46,114.06,Returning
+ORD-0547,2025-04-26,North,Furniture,Office Chair,7,412.38,0.05,2742.31,1789.72,952.59,New
+ORD-0405,2025-04-26,North,Accessories,Headphones,2,15.14,0.15,25.73,16.65,9.08,New
+ORD-0109,2025-04-27,North,Technology,Laptop,8,335.99,0.05,2553.5,1827.77,725.73,Returning
+ORD-0415,2025-04-27,East,Accessories,USB Hub,2,164.17,0.1,295.51,180.59,114.92,New
+ORD-0412,2025-04-28,South,Furniture,Bookshelf,8,359.34,0.0,2874.73,1782.33,1092.4,Returning
+ORD-0160,2025-04-30,Central,Office Supplies,Notebook,1,43.96,0.05,41.76,21.1,20.66,Returning
+ORD-0441,2025-04-30,North,Furniture,Bookshelf,2,189.72,0.05,360.48,235.26,125.22,Returning
+ORD-0323,2025-05-02,West,Office Supplies,Stapler,4,8.42,0.05,31.98,16.16,15.82,Returning
+ORD-0440,2025-05-03,North,Accessories,USB Hub,8,178.14,0.15,1211.37,783.83,427.54,Returning
+ORD-0074,2025-05-08,South,Technology,Keyboard,5,404.23,0.0,2021.15,1374.38,646.77,Returning
+ORD-0212,2025-05-08,East,Technology,Printer,5,64.66,0.05,307.13,219.84,87.29,New
+ORD-0473,2025-05-09,North,Technology,Keyboard,7,352.93,0.15,2099.96,1679.96,420.0,New
+ORD-0544,2025-05-11,West,Office Supplies,File Folder,4,14.06,0.0,56.25,27.0,29.25,Returning
+ORD-0392,2025-05-11,North,Office Supplies,Stapler,5,18.38,0.05,87.31,44.11,43.2,New
+ORD-0329,2025-05-12,Central,Technology,Monitor,8,513.68,0.0,4109.44,2794.42,1315.02,Returning
+ORD-0331,2025-05-12,West,Furniture,Office Chair,6,560.79,0.1,3028.24,2086.12,942.12,Returning
+ORD-0247,2025-05-14,East,Accessories,Mouse,1,63.5,0.05,60.33,34.93,25.4,Returning
+ORD-0505,2025-05-14,East,Office Supplies,Pen Set,7,4.09,0.2,22.92,13.75,9.17,New
+ORD-0064,2025-05-18,Central,Technology,Keyboard,3,533.27,0.1,1439.84,1087.88,351.96,Returning
+ORD-0224,2025-05-19,East,Technology,Monitor,2,667.22,0.05,1267.71,907.42,360.29,Returning
+ORD-0140,2025-05-20,East,Technology,Laptop,1,605.71,0.15,514.85,411.88,102.97,Returning
+ORD-0519,2025-05-21,South,Furniture,Office Chair,1,265.81,0.15,225.94,164.8,61.14,New
+ORD-0123,2025-05-26,West,Accessories,USB Hub,2,152.66,0.0,305.32,167.93,137.39,New
+ORD-0475,2025-05-27,Central,Furniture,Desk,7,462.67,0.15,2752.88,2007.98,744.9,New
+ORD-0458,2025-05-27,Central,Furniture,Desk,7,368.07,0.05,2447.67,1597.43,850.24,Returning
+ORD-0520,2025-05-28,North,Furniture,Meeting Table,1,407.97,0.0,407.97,252.94,155.03,Returning
+ORD-0252,2025-05-29,West,Furniture,Meeting Table,6,293.98,0.0,1763.9,1093.62,670.28,Returning
+ORD-0345,2025-05-31,West,Technology,Monitor,4,278.21,0.2,890.26,756.72,133.54,Returning
+ORD-0058,2025-05-31,Central,Technology,Keyboard,3,201.56,0.15,513.98,411.18,102.8,New
+ORD-0261,2025-06-01,Central,Technology,Keyboard,1,703.73,0.15,598.17,478.54,119.63,New
+ORD-0060,2025-06-04,North,Office Supplies,File Folder,4,10.99,0.0,43.96,21.1,22.86,Returning
+ORD-0292,2025-06-06,East,Accessories,Webcam,8,107.11,0.05,814.01,471.27,342.74,New
+ORD-0464,2025-06-06,West,Furniture,Desk,5,578.54,0.0,2892.69,1793.47,1099.22,Returning
+ORD-0380,2025-06-07,North,Technology,Keyboard,5,94.22,0.1,423.97,320.33,103.64,Returning
+ORD-0001,2025-06-08,West,Office Supplies,Stapler,4,6.05,0.1,21.78,11.62,10.16,New
+ORD-0010,2025-06-08,North,Furniture,Desk,7,47.83,0.05,318.08,207.59,110.49,Returning
+ORD-0172,2025-06-09,South,Furniture,Desk,7,238.86,0.05,1588.41,1036.64,551.77,Returning
+ORD-0424,2025-06-10,East,Office Supplies,Stapler,8,7.91,0.0,63.32,30.39,32.93,Returning
+ORD-0166,2025-06-10,West,Technology,Keyboard,8,469.45,0.15,3192.26,2553.81,638.45,Returning
+ORD-0038,2025-06-12,North,Accessories,Mouse,2,24.36,0.15,41.42,26.8,14.62,Returning
+ORD-0379,2025-06-12,North,Office Supplies,Pen Set,8,24.18,0.05,183.8,92.87,90.93,Returning
+ORD-0414,2025-06-12,Central,Accessories,Mouse,8,154.68,0.05,1175.54,680.58,494.96,Returning
+ORD-0219,2025-06-12,East,Office Supplies,Stapler,2,33.38,0.05,63.42,32.05,31.37,New
+ORD-0159,2025-06-13,East,Furniture,Meeting Table,4,256.2,0.1,922.32,635.38,286.94,Returning
+ORD-0115,2025-06-14,Central,Accessories,USB Hub,3,132.36,0.05,377.23,218.4,158.83,Returning
+ORD-0582,2025-06-15,North,Technology,Printer,7,873.47,0.1,5502.87,4157.73,1345.14,New
+ORD-0366,2025-06-16,East,Office Supplies,Notebook,6,20.64,0.1,111.43,59.43,52.0,Returning
+ORD-0530,2025-06-23,South,Furniture,Desk,8,282.7,0.1,2035.44,1402.19,633.25,Returning
+ORD-0588,2025-06-24,South,Furniture,Meeting Table,2,478.5,0.1,861.31,593.34,267.97,Returning
+ORD-0214,2025-06-25,South,Office Supplies,Notebook,5,14.91,0.05,70.83,35.79,35.04,New
+ORD-0579,2025-06-27,North,Technology,Monitor,4,198.96,0.0,795.85,541.18,254.67,Returning
+ORD-0417,2025-06-28,East,Technology,Laptop,6,271.4,0.0,1628.43,1107.33,521.1,Returning
+ORD-0177,2025-06-29,North,Office Supplies,Stapler,8,14.74,0.0,117.93,56.6,61.33,Returning
+ORD-0539,2025-06-30,West,Technology,Keyboard,4,402.33,0.0,1609.32,1094.34,514.98,New
+ORD-0114,2025-07-02,West,Accessories,USB Hub,1,178.61,0.05,169.68,98.23,71.45,New
+ORD-0207,2025-07-02,Central,Accessories,Webcam,8,54.69,0.1,393.75,240.63,153.12,Returning
+ORD-0201,2025-07-03,East,Office Supplies,Notebook,5,31.01,0.0,155.07,74.43,80.64,Returning
+ORD-0307,2025-07-03,Central,Accessories,Webcam,7,99.27,0.1,625.37,382.17,243.2,New
+ORD-0111,2025-07-05,North,Office Supplies,Notebook,7,41.72,0.1,262.85,140.19,122.66,Returning
+ORD-0226,2025-07-07,South,Furniture,Meeting Table,7,334.7,0.05,2225.75,1452.59,773.16,Returning
+ORD-0460,2025-07-08,West,Office Supplies,Notebook,4,2.88,0.15,9.78,5.52,4.26,Returning
+ORD-0003,2025-07-09,North,Accessories,Webcam,6,161.83,0.1,873.89,534.04,339.85,Returning
+ORD-0468,2025-07-11,West,Office Supplies,Notebook,6,4.65,0.0,27.9,13.39,14.51,New
+ORD-0071,2025-07-11,West,Accessories,Webcam,7,28.58,0.1,180.04,110.03,70.01,Returning
+ORD-0093,2025-07-11,East,Accessories,Mouse,3,125.2,0.1,338.03,206.57,131.46,Returning
+ORD-0499,2025-07-13,East,Office Supplies,Stapler,2,35.36,0.0,70.72,33.95,36.77,Returning
+ORD-0227,2025-07-16,West,Technology,Laptop,7,897.88,0.0,6285.13,4273.89,2011.24,Returning
+ORD-0118,2025-07-16,Central,Technology,Monitor,3,655.64,0.1,1770.22,1337.5,432.72,Returning
+ORD-0036,2025-07-17,South,Furniture,Desk,4,202.74,0.05,770.39,502.78,267.61,Returning
+ORD-0487,2025-07-21,South,Office Supplies,Notebook,2,40.54,0.05,77.03,38.92,38.11,New
+ORD-0570,2025-07-24,Central,Furniture,Office Chair,4,347.19,0.0,1388.76,861.03,527.73,Returning
+ORD-0279,2025-07-24,West,Accessories,Webcam,7,169.3,0.05,1125.85,651.81,474.04,Returning
+ORD-0426,2025-07-27,East,Office Supplies,Pen Set,3,28.85,0.1,77.89,41.54,36.35,Returning
+ORD-0290,2025-07-29,West,Office Supplies,Stapler,4,8.2,0.0,32.8,15.74,17.06,New
+ORD-0014,2025-07-29,North,Office Supplies,Stapler,4,29.94,0.05,113.78,57.49,56.29,Returning
+ORD-0339,2025-07-30,South,Office Supplies,Pen Set,4,21.82,0.15,74.2,41.9,32.3,Returning
+ORD-0012,2025-07-30,East,Accessories,Webcam,8,142.39,0.1,1025.19,626.51,398.68,New
+ORD-0369,2025-08-01,South,Office Supplies,File Folder,5,33.71,0.0,168.55,80.91,87.64,New
+ORD-0437,2025-08-01,East,Technology,Monitor,5,530.64,0.05,2520.52,1804.16,716.36,Returning
+ORD-0542,2025-08-02,South,Office Supplies,Pen Set,4,27.13,0.1,97.68,52.09,45.59,Returning
+ORD-0090,2025-08-03,East,Furniture,Office Chair,8,106.2,0.0,849.64,526.78,322.86,Returning
+ORD-0386,2025-08-03,East,Office Supplies,Notebook,5,43.57,0.05,206.96,104.57,102.39,Returning
+ORD-0006,2025-08-05,West,Accessories,Mouse,4,43.98,0.0,175.94,96.77,79.17,Returning
+ORD-0141,2025-08-08,Central,Technology,Laptop,4,338.16,0.0,1352.65,919.8,432.85,Returning
+ORD-0550,2025-08-08,West,Technology,Laptop,5,935.36,0.1,4209.11,3180.22,1028.89,Returning
+ORD-0033,2025-08-08,Central,Office Supplies,File Folder,1,41.77,0.15,35.5,20.05,15.45,Returning
+ORD-0170,2025-08-09,North,Office Supplies,Notebook,8,9.53,0.05,72.45,36.61,35.84,New
+ORD-0143,2025-08-09,Central,Accessories,Headphones,5,117.64,0.15,499.95,323.5,176.45,Returning
+ORD-0471,2025-08-12,Central,Accessories,USB Hub,1,39.22,0.05,37.26,21.57,15.69,Returning
+ORD-0420,2025-08-14,West,Accessories,Webcam,6,129.76,0.0,778.55,428.2,350.35,Returning
+ORD-0561,2025-08-15,Central,Technology,Laptop,2,331.19,0.0,662.38,450.42,211.96,New
+ORD-0356,2025-08-17,Central,Furniture,Desk,5,122.18,0.15,519.27,378.76,140.51,Returning
+ORD-0453,2025-08-18,East,Accessories,Mouse,2,39.72,0.0,79.44,43.69,35.75,Returning
+ORD-0567,2025-08-21,South,Accessories,Headphones,5,156.51,0.1,704.3,430.4,273.9,New
+ORD-0478,2025-08-22,East,Office Supplies,Stapler,7,27.34,0.1,172.24,91.86,80.38,Returning
+ORD-0107,2025-08-26,East,Accessories,Headphones,8,100.06,0.05,760.43,440.25,320.18,New
+ORD-0257,2025-08-27,North,Furniture,Office Chair,3,278.6,0.2,668.64,518.2,150.44,Returning
+ORD-0372,2025-08-28,West,Office Supplies,Notebook,3,6.45,0.1,17.42,9.29,8.13,Returning
+ORD-0188,2025-08-31,West,Technology,Monitor,1,260.7,0.05,247.66,177.27,70.39,Returning
+ORD-0589,2025-09-01,North,Accessories,Webcam,6,51.04,0.0,306.24,168.43,137.81,Returning
+ORD-0327,2025-09-01,South,Office Supplies,File Folder,4,12.52,0.2,40.06,24.04,16.02,Returning
+ORD-0566,2025-09-02,South,Furniture,Bookshelf,7,564.61,0.1,3557.03,2450.4,1106.63,New
+ORD-0358,2025-09-02,South,Office Supplies,Stapler,2,2.56,0.0,5.12,2.46,2.66,Returning
+ORD-0195,2025-09-03,Central,Office Supplies,File Folder,5,29.54,0.15,125.54,70.89,54.65,New
+ORD-0258,2025-09-07,North,Technology,Printer,3,305.16,0.15,778.17,622.53,155.64,New
+ORD-0523,2025-09-07,South,Office Supplies,File Folder,7,16.72,0.0,117.04,56.18,60.86,New
+ORD-0340,2025-09-08,South,Technology,Printer,6,753.47,0.0,4520.81,3074.15,1446.66,New
+ORD-0089,2025-09-09,West,Furniture,Meeting Table,1,230.76,0.1,207.68,143.07,64.61,Returning
+ORD-0266,2025-09-09,South,Office Supplies,Notebook,8,5.09,0.1,36.65,19.55,17.1,New
+ORD-0270,2025-09-10,West,Technology,Printer,7,132.73,0.1,836.17,631.77,204.4,Returning
+ORD-0489,2025-09-11,West,Furniture,Office Chair,6,283.09,0.0,1698.54,1053.1,645.44,Returning
+ORD-0391,2025-09-12,North,Accessories,USB Hub,6,138.41,0.1,747.43,456.76,290.67,Returning
+ORD-0596,2025-09-12,North,Accessories,USB Hub,5,119.58,0.0,597.91,328.85,269.06,Returning
+ORD-0594,2025-09-12,South,Office Supplies,Pen Set,7,3.82,0.1,24.07,12.84,11.23,New
+ORD-0129,2025-09-13,West,Technology,Monitor,2,528.13,0.05,1003.44,718.25,285.19,New
+ORD-0269,2025-09-13,Central,Furniture,Office Chair,5,95.62,0.0,478.09,296.41,181.68,New
+ORD-0311,2025-09-13,South,Accessories,USB Hub,1,108.54,0.1,97.69,59.7,37.99,Returning
+ORD-0378,2025-09-14,North,Technology,Laptop,6,883.87,0.1,4772.91,3606.2,1166.71,Returning
+ORD-0351,2025-09-15,North,Technology,Laptop,5,365.24,0.0,1826.21,1241.82,584.39,Returning
+ORD-0078,2025-09-16,South,Furniture,Meeting Table,8,454.41,0.0,3635.28,2253.87,1381.41,New
+ORD-0288,2025-09-16,West,Technology,Monitor,1,447.96,0.05,425.56,304.61,120.95,Returning
+ORD-0075,2025-09-17,West,Accessories,USB Hub,8,107.73,0.2,689.46,474.0,215.46,Returning
+ORD-0439,2025-09-18,South,Technology,Monitor,5,205.92,0.15,875.17,700.14,175.03,Returning
+ORD-0501,2025-09-20,North,Technology,Keyboard,4,604.36,0.05,2296.56,1643.85,652.71,Returning
+ORD-0583,2025-09-21,West,Furniture,Bookshelf,5,200.7,0.05,953.32,622.17,331.15,Returning
+ORD-0079,2025-09-21,East,Technology,Monitor,7,301.34,0.05,2003.9,1434.37,569.53,Returning
+ORD-0427,2025-09-22,West,Technology,Laptop,4,665.46,0.1,2395.66,1810.05,585.61,Returning
+ORD-0084,2025-09-23,West,Furniture,Bookshelf,7,182.1,0.05,1210.94,790.3,420.64,New
+ORD-0264,2025-09-24,South,Furniture,Office Chair,3,296.16,0.0,888.48,550.86,337.62,New
+ORD-0057,2025-09-26,Central,Office Supplies,Pen Set,7,23.25,0.0,162.74,78.11,84.63,New
+ORD-0249,2025-09-27,East,Technology,Printer,8,722.41,0.05,5490.28,3929.89,1560.39,New
+ORD-0381,2025-09-29,Central,Accessories,Webcam,3,99.87,0.0,299.62,164.79,134.83,Returning
+ORD-0585,2025-10-01,Central,Office Supplies,Pen Set,4,29.98,0.0,119.94,57.57,62.37,New
+ORD-0409,2025-10-03,North,Technology,Laptop,3,760.56,0.0,2281.68,1551.54,730.14,Returning
+ORD-0199,2025-10-06,North,Technology,Monitor,2,267.95,0.15,455.51,364.41,91.1,Returning
+ORD-0101,2025-10-07,North,Furniture,Desk,3,307.04,0.05,875.07,571.1,303.97,New
+ORD-0408,2025-10-07,South,Office Supplies,Pen Set,2,7.53,0.1,13.55,7.23,6.32,Returning
+ORD-0545,2025-10-08,Central,Technology,Printer,5,849.35,0.0,4246.76,2887.8,1358.96,Returning
+ORD-0021,2025-10-09,North,Accessories,Headphones,8,122.48,0.05,930.87,538.92,391.95,Returning
+ORD-0262,2025-10-10,East,Technology,Printer,1,817.54,0.1,735.78,555.92,179.86,Returning
+ORD-0370,2025-10-10,East,Furniture,Meeting Table,6,376.43,0.15,1919.81,1400.33,519.48,New
+ORD-0283,2025-10-10,South,Technology,Printer,5,504.01,0.05,2394.03,1713.62,680.41,Returning
+ORD-0211,2025-10-13,South,Technology,Laptop,7,546.35,0.1,3442.02,2600.64,841.38,New
+ORD-0485,2025-10-13,Central,Accessories,USB Hub,3,102.11,0.1,275.71,168.49,107.22,Returning
+ORD-0213,2025-10-17,South,Accessories,USB Hub,8,103.41,0.0,827.31,455.02,372.29,Returning
+ORD-0413,2025-10-18,Central,Furniture,Meeting Table,6,463.48,0.15,2363.75,1724.15,639.6,Returning
+ORD-0338,2025-10-18,South,Technology,Laptop,8,684.02,0.1,4924.94,3721.06,1203.88,Returning
+ORD-0495,2025-10-19,West,Furniture,Desk,4,46.45,0.1,167.21,115.19,52.02,Returning
+ORD-0442,2025-10-26,North,Technology,Keyboard,8,176.21,0.0,1409.67,958.58,451.09,New
+ORD-0047,2025-10-26,North,Technology,Laptop,2,174.43,0.1,313.98,237.23,76.75,New
+ORD-0406,2025-10-27,South,Office Supplies,Pen Set,3,38.94,0.0,116.83,56.08,60.75,New
+ORD-0251,2025-10-28,West,Office Supplies,File Folder,7,43.55,0.15,259.1,146.32,112.78,New
+ORD-0326,2025-10-29,East,Office Supplies,Pen Set,6,31.98,0.0,191.9,92.11,99.79,Returning
+ORD-0296,2025-10-29,South,Accessories,Headphones,4,152.92,0.05,581.09,336.42,244.67,New
+ORD-0407,2025-10-30,Central,Furniture,Meeting Table,1,270.63,0.0,270.63,167.79,102.84,Returning
+ORD-0280,2025-10-30,East,Furniture,Meeting Table,1,166.49,0.0,166.49,103.23,63.26,New
+ORD-0529,2025-10-31,Central,Furniture,Office Chair,4,342.86,0.0,1371.46,850.3,521.16,Returning
+ORD-0241,2025-11-01,East,Furniture,Desk,3,275.18,0.15,701.72,511.84,189.88,New
+ORD-0263,2025-11-02,West,Accessories,Webcam,2,160.68,0.1,289.22,176.74,112.48,New
+ORD-0347,2025-11-02,South,Furniture,Desk,6,415.43,0.0,2492.58,1545.4,947.18,New
+ORD-0528,2025-11-03,North,Technology,Keyboard,1,77.97,0.0,77.97,53.02,24.95,Returning
+ORD-0054,2025-11-03,North,Office Supplies,Pen Set,6,11.36,0.0,68.15,32.71,35.44,Returning
+ORD-0592,2025-11-04,West,Furniture,Desk,1,523.06,0.0,523.06,324.3,198.76,Returning
+ORD-0146,2025-11-04,East,Accessories,Headphones,5,76.72,0.15,326.07,210.99,115.08,New
+ORD-0178,2025-11-04,Central,Furniture,Office Chair,7,143.44,0.0,1004.05,622.51,381.54,New
+ORD-0497,2025-11-05,South,Technology,Printer,2,194.81,0.15,331.17,264.94,66.23,Returning
+ORD-0474,2025-11-09,West,Furniture,Bookshelf,8,576.93,0.15,3923.13,2861.58,1061.55,Returning
+ORD-0167,2025-11-10,Central,Furniture,Desk,6,391.55,0.1,2114.38,1456.57,657.81,New
+ORD-0328,2025-11-10,North,Technology,Keyboard,3,423.54,0.15,1080.03,864.02,216.01,Returning
+ORD-0152,2025-11-11,South,Technology,Keyboard,6,385.94,0.05,2199.88,1574.65,625.23,New
+ORD-0110,2025-11-12,South,Accessories,Mouse,6,68.04,0.0,408.21,224.52,183.69,Returning
+ORD-0218,2025-11-16,West,Accessories,Headphones,8,154.46,0.1,1112.14,679.64,432.5,Returning
+ORD-0512,2025-11-16,Central,Furniture,Desk,5,592.42,0.0,2962.12,1836.51,1125.61,New
+ORD-0094,2025-11-17,North,Accessories,Headphones,4,98.44,0.05,374.07,216.57,157.5,Returning
+ORD-0491,2025-11-17,North,Furniture,Bookshelf,1,120.12,0.05,114.11,74.47,39.64,New
+ORD-0575,2025-11-20,North,Furniture,Desk,6,222.47,0.15,1134.62,827.6,307.02,New
+ORD-0300,2025-11-20,South,Furniture,Office Chair,8,529.29,0.0,4234.33,2625.28,1609.05,Returning
+ORD-0276,2025-11-21,North,Technology,Printer,2,219.69,0.0,439.38,298.78,140.6,New
+ORD-0206,2025-11-21,East,Office Supplies,Notebook,3,34.66,0.15,88.39,49.92,38.47,Returning
+ORD-0273,2025-11-23,East,Office Supplies,File Folder,5,29.59,0.1,133.14,71.01,62.13,Returning
+ORD-0433,2025-11-25,West,Accessories,Webcam,3,98.94,0.15,252.29,163.25,89.04,New
+ORD-0011,2025-12-02,North,Technology,Monitor,6,448.77,0.05,2558.0,1830.99,727.01,New
+ORD-0590,2025-12-04,North,Office Supplies,File Folder,6,29.19,0.0,175.12,84.06,91.06,New
+ORD-0470,2025-12-05,East,Technology,Keyboard,3,183.3,0.0,549.89,373.92,175.97,New
+ORD-0034,2025-12-07,Central,Accessories,USB Hub,7,101.13,0.05,672.52,389.36,283.16,Returning
+ORD-0525,2025-12-07,West,Furniture,Desk,5,118.97,0.0,594.85,368.81,226.04,New
+ORD-0048,2025-12-08,Central,Technology,Printer,5,770.34,0.15,3273.95,2619.16,654.79,Returning
+ORD-0144,2025-12-10,South,Furniture,Desk,4,295.93,0.0,1183.71,733.9,449.81,New
+ORD-0230,2025-12-12,South,Technology,Printer,5,127.09,0.2,508.34,432.09,76.25,Returning
+ORD-0314,2025-12-13,Central,Office Supplies,Pen Set,4,31.2,0.2,99.85,59.91,39.94,Returning
+ORD-0100,2025-12-14,North,Accessories,USB Hub,2,57.28,0.0,114.56,63.01,51.55,Returning
+ORD-0240,2025-12-16,East,Technology,Keyboard,7,768.3,0.0,5378.08,3657.09,1720.99,New
+ORD-0318,2025-12-17,East,Furniture,Bookshelf,7,408.39,0.05,2715.8,1772.41,943.39,Returning
+ORD-0447,2025-12-17,North,Office Supplies,Pen Set,5,5.77,0.0,28.86,13.85,15.01,New
+ORD-0095,2025-12-19,Central,Furniture,Office Chair,6,578.28,0.15,2949.21,2151.19,798.02,New
+ORD-0008,2025-12-19,South,Office Supplies,Stapler,6,15.07,0.05,85.9,43.4,42.5,Returning
+ORD-0067,2025-12-20,West,Technology,Monitor,3,681.25,0.05,1941.55,1389.74,551.81,Returning
+ORD-0031,2025-12-20,East,Technology,Laptop,2,93.31,0.0,186.62,126.9,59.72,Returning
+ORD-0179,2025-12-21,East,Office Supplies,File Folder,7,43.47,0.05,289.1,146.07,143.03,New
+ORD-0382,2025-12-24,South,Accessories,USB Hub,5,22.91,0.1,103.1,63.01,40.09,New
+ORD-0578,2025-12-26,South,Office Supplies,Notebook,8,16.81,0.05,127.78,64.56,63.22,New
+ORD-0466,2025-12-28,East,Accessories,USB Hub,1,23.73,0.1,21.36,13.05,8.31,Returning
+ORD-0507,2025-12-30,South,Technology,Laptop,6,741.62,0.2,3559.79,3025.83,533.96,New
+ORD-0397,2025-12-31,North,Accessories,Webcam,7,62.15,0.1,391.56,239.28,152.28,New
